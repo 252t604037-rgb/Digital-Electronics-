@@ -1,0 +1,360 @@
+DIGITAL ELECTRONICS – ASSIGNMENT ANSWERS
+
+PART I – NUMBER SYSTEMS & DIGITAL CODES
+
+1. Decimal to Binary, Octal and Hexadecimal
+
+Decimal| Binary| Octal| Hexadecimal
+45| 101101| 55| 2D
+173| 10101101| 255| AD
+625| 1001110001| 1161| 271
+
+2. Binary to Decimal and Hexadecimal
+
+Given: 101101.101
+
+Decimal = 45.625
+
+Hexadecimal = 2D.A
+
+3. Hexadecimal to Binary and Decimal
+
+Given: 3A7
+
+Binary = 001110100111
+
+Decimal = 935
+
+4. Binary Addition
+
+   10110110
+ + 01101101
+ -----------
+  100100011
+
+Answer = 100100011
+
+5. 2's Complement Subtraction
+
+Given: 11001010 - 01011101
+
+1's complement = 10100010
+
+2's complement = 10100011
+
+   11001010
+ + 10100011
+ -----------
+  1 01101101
+
+Answer = 01101101
+
+6. Represent -37 in 8-bit
+
+Positive 37 = 00100101
+
+Signed Magnitude = 10100101
+
+1's Complement = 11011010
+
+2's Complement = 11011011
+
+7. Number Range
+
+Unsigned range = 0 to 2ⁿ - 1
+
+2's complement range = -2ⁿ⁻¹ to 2ⁿ⁻¹ - 1
+
+Bits| Unsigned Range| Signed Range
+8| 0 to 255| -128 to 127
+12| 0 to 4095| -2048 to 2047
+
+8. Hexadecimal Arithmetic
+
+3F2 + A7C = E6E
+
+800 - 2D5 = 52B
+
+9. Decimal Fractions to Binary
+
+0.6875 = 0.1011
+
+19.625 = 10011.101
+
+10. Signed Overflow
+
+Overflow occurs when two numbers with the same sign produce a result with the opposite sign.
+
+First:
+
+  01110110
++ 01011101
+----------
+  11010101
+
+Overflow occurs.
+
+Second:
+
+  10010110
++ 10100101
+----------
+1 00111011
+
+Overflow occurs.
+
+11. Decimal 59 to Codes
+
+BCD = 0101 1001
+
+Excess-3 = 1000 1100
+
+Gray Code = 100110
+
+12. Gray to Binary
+
+Given Gray code = 1101011
+
+Binary = 1001101
+
+Converted Gray code = 1101011
+
+13. 4-bit Binary to Gray Converter
+
+G3 = A3
+
+G2 = A3 XOR A2
+
+G1 = A2 XOR A1
+
+G0 = A1 XOR A0
+
+14. Invalid BCD Codes
+
+Valid BCD codes = 0000 to 1001.
+
+Invalid BCD codes = 1010 to 1111.
+
+Number of invalid combinations = 6.
+
+15. 6-bit Counter
+
+Number of states = 2⁶ = 64
+
+Maximum unsigned value = 63
+
+Signed 2's complement range = -32 to +31
+
+Maximum signed value = 31
+
+---
+
+PART II – BOOLEAN ALGEBRA & COMBINATIONAL CIRCUITS
+
+16. Boolean Simplification
+
+Given:
+
+F = A'B + AB + AB'
+
+F = B(A' + A) + AB'
+
+F = B + AB'
+
+F = B + A
+
+Answer: F = A + B
+
+17. 3-variable K-map
+
+Given:
+
+F(A,B,C) = Σm(1,2,3,5,7)
+
+Simplified answer:
+
+F = C + A'B
+
+18. 4-variable K-map
+
+Given:
+
+F(A,B,C,D) = Σm(0,2,3,6,7,8,10,11,14,15)
+
+Simplified answer:
+
+F = C + B'D'
+
+19. Consensus Theorem
+
+Given:
+
+F = AB + A'C + BC
+
+By consensus theorem, BC is redundant.
+
+Answer:
+
+F = AB + A'C
+
+20. NAND Gate Implementation
+
+Given:
+
+F = (A+B)(C+D)
+
+Using NAND gates:
+
+A' = NAND(A,A)
+
+B' = NAND(B,B)
+
+C' = NAND(C,C)
+
+D' = NAND(D,D)
+
+X = NAND(A',B') = A+B
+
+Y = NAND(C',D') = C+D
+
+Z = NAND(X,Y)
+
+F = NAND(Z,Z)
+
+21. XOR Using NAND Gates
+
+Required number of NAND gates = 4.
+
+N1 = A NAND B
+
+N2 = A NAND N1
+
+N3 = B NAND N1
+
+Y = N2 NAND N3
+
+Answer: XOR using 4 NAND gates.
+
+22. Half Adder
+
+Sum = A XOR B
+
+Carry = AB
+
+Truth Table:
+
+A| B| Sum| Carry
+0| 0| 0| 0
+0| 1| 1| 0
+1| 0| 1| 0
+1| 1| 0| 1
+
+23. Full Adder
+
+Sum = A XOR B XOR Cin
+
+Carry = AB + ACin + BCin
+
+24. 4-bit Ripple Carry Adder
+
+A 4-bit ripple carry adder uses 4 full adders.
+
+The carry output of one full adder is connected to the next full adder.
+
+Carry propagation causes delay in the circuit.
+
+25. 4-to-1 Multiplexer
+
+Output equation:
+
+Y = I0S1'S0' + I1S1'S0 + I2S1S0' + I3S1S0
+
+26. 4-to-1 MUX Implementation
+
+Given:
+
+F(A,B,C) = Σm(1,2,5,7)
+
+Select lines = A and B.
+
+I0 = C
+
+I1 = C'
+
+I2 = C
+
+I3 = C
+
+27. 3-to-8 Decoder
+
+Y0 = EA'B'C'
+
+Y1 = EA'B'C
+
+Y2 = EA'BC'
+
+Y3 = EA'BC
+
+Y4 = EAB'C'
+
+Y5 = EAB'C
+
+Y6 = EABC'
+
+Y7 = EABC
+
+28. Binary to BCD Conversion
+
+Binary-to-BCD conversion requires logic circuits because binary and BCD use different representations.
+
+BCD represents every decimal digit separately using 4 bits.
+
+29. 2-bit Magnitude Comparator
+
+Let A = A1A0 and B = B1B0.
+
+A > B = A1B1' + (A1 XNOR B1)A0B0'
+
+A = B = (A1 XNOR B1)(A0 XNOR B0)
+
+A < B = A1'B1 + (A1 XNOR B1)A0'B0
+
+30. Sensor Selection
+
+Suitable circuit = 8-to-1 Multiplexer.
+
+Number of inputs = 8.
+
+Number of select lines = 3.
+
+31. Parity Generator and Checker
+
+4-bit parity generator:
+
+P = A XOR B XOR C XOR D
+
+5-bit even parity checker:
+
+E = A XOR B XOR C XOR D XOR P
+
+E = 0 means even parity.
+
+E = 1 means odd parity.
+
+32. Don't-Care Conditions
+
+Don't-care conditions are represented by X in K-maps.
+
+They can be treated as 0 or 1 to obtain simpler Boolean expressions.
+
+Example:
+
+F(A,B,C) = Σm(1,3,5,7)
+
+Simplified expression:
+
+F = C
+
+---
+
+END OF PART I & PART II
